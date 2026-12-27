@@ -1,64 +1,94 @@
-# Perbandingan V1 dan V2 · Multinomial Naïve Bayes
+# Perbandingan V1 dan V2 pada ulasan busana
 
-**V2 dipilih di antara dua pipeline CountVectorizer.** Pada 166 ulasan uji, V2 mengenali tiga ulasan positif tambahan. Kedua versi masih melewatkan lima ulasan kelas negatif/netral. Bagi penjual, manfaat yang terlihat adalah berkurangnya ulasan positif yang ikut masuk antrean pemeriksaan.
+**V2 dipilih berdasarkan F1-macro validasi silang sebesar 94,69%.** Pada 166 ulasan uji, V2 memperbaiki enam keputusan V1, tetapi membuat tiga kesalahan baru. Jumlah prediksi benar naik dari 155 menjadi 158. Bagi penjual, dampaknya adalah dua ulasan negatif/netral tambahan masuk ke antrean pemeriksaan dan satu ulasan positif lebih sedikit ikut masuk.
 
-## Rancangan sesuai UAS
+[Petunjuk menjalankan proyek](README.md) · [Ringkasan hasil](output/perbandingan.csv) · [Prediksi berpasangan](output/pasangan_uji.csv)
 
-Gunakan kasus, dataset, target biner dan algoritma UTS yang sama. Dari 831 rekaman, hapus satu duplikat persis. Split terstratifikasi 80/20 dengan seed 42 menghasilkan 664 latih dan 166 uji. Tidak ada ulasan kosong, teks bersih yang melintasi split, atau ulasan uji tanpa fitur. Frekuensi kata nonnegatif dapat digunakan langsung. Tidak diperlukan imputasi atau scaling.
+## Rancangan eksperimen
 
-Kedua versi memakai lima fold StratifiedGroupKFold identik berdasarkan teks bersih V1. Pemeriksaan di kedua versi memastikan teks bersih identik tidak melintasi fold. Aturan bahasa tetap tidak melakukan fitting. Pipeline mempelajari kosakata dan bobot model hanya dari bagian latih setiap fold. GridSearchCV per versi menguji 24 kombinasi (alpha 0,1/0,5/1/2, batas 500/1.000/2.000 fitur, unigram atau unigram bersama bigram). Model terbaik di-fit ulang pada 664 ulasan lalu disimpan, dimuat ulang dan diuji.
+Kedua versi melanjutkan proyek UTS dengan dataset, target biner dan Multinomial Naïve Bayes yang sama. Kelas 0 berarti negatif/netral dan kelas 1 positif sesuai definisi UTS. F1-macro menjadi metrik utama karena memberi bobot yang sama pada F1 kedua kelas.
 
-F1-macro menjadi metrik utama karena merata-ratakan F1 kedua kelas dengan bobot setara. Pemilihan konfigurasi menggunakan rerata validasi. Uji akhir dipakai untuk membandingkan prediksi per ulasan.
+- Dari 831 ulasan, satu duplikat dihapus. Pembagian terstratifikasi 80/20 dengan seed 42 menghasilkan 664 ulasan latih dan 166 ulasan uji.
+- Kedua versi memakai lima fold StratifiedGroupKFold yang identik. Teks bersih V1 menjadi dasar pengelompokan. Pemeriksaan kedua versi tidak menemukan teks bersih identik yang melintasi fold atau batas latih dan uji.
+- Pembersihan memakai aturan tetap. Pipeline mempelajari kosakata dan parameter model hanya dari bagian latih setiap fold. Tidak ada teks bersih kosong atau ulasan uji tanpa fitur. Data lengkap dan frekuensi kata nonnegatif tidak memerlukan imputasi atau scaling.
+- GridSearchCV menguji empat nilai alpha (0,1, 0,5, 1 dan 2), tiga batas fitur (500, 1.000 dan 2.000) serta dua rentang n-gram. Setiap versi menjalani 24 kombinasi × 5 fold. Model terpilih dilatih ulang pada 664 ulasan, disimpan, lalu dimuat kembali untuk evaluasi.
 
-## Apa yang berubah
+## Perubahan prapemrosesan
 
-V1 memakai normalisasi huruf, spasi pengganti tanda baca, penyederhanaan huruf berulang, kamus slang, pemeliharaan negasi, stopword dan stemming Sastrawi. V2 menambahkan aturan berikut sebelum vektorisasi.
+V1 menyeragamkan huruf, mengganti tanda baca dengan spasi, mengurangi huruf berulang, menormalkan bahasa informal, menyaring stopword sambil mempertahankan negasi, lalu melakukan stemming dengan Sastrawi.
 
-- Normalisasi variasi seperti “cpt” dan “cepet” menjadi “cepat”, serta “nyesel” menjadi “sesal” agar ejaan berbeda berbagi fitur.
-- Fitur isyarat_pujian dan isyarat_keluhan menggabungkan kata dengan kecenderungan serupa. Jika negasi langsung mendahului kata dalam kamus, V2 membuat fitur negasi seperti neg_bagus dan membalik isyaratnya. Tanda baca membatasi jangkauan aturan.
-- “cepat” di depan kata keluhan digabung dengan kata berikutnya agar tidak berdiri sendiri sebagai pujian. Kata pertama setelah “tapi” mendapat fitur kontras tambahan. Fitur hanya digunakan bila masuk kosakata latih. Keputusan akhir tetap berasal dari Naïve Bayes.
+| Perubahan V2 | Alasan dan contoh |
+|---|---|
+| Normalisasi tambahan | “cpt” dan “cepet” menjadi “cepat” agar ejaan berbeda berbagi fitur. |
+| Negasi dalam satu klausa | “tidak bagus” menghasilkan `neg_bagus` dan `isyarat_keluhan`. Aturan berlaku pada kata berikutnya yang dikenali kamus setelah pembersihan. |
+| Isyarat sentimen | Kata pujian dan keluhan mendapat fitur kelompok sehingga kata berbeda dapat berbagi informasi. |
+| Frasa dan kontras | “cepat rusak” menghasilkan `cepat_rusak`. Kata pertama setelah “tapi” mendapat penanda kontras. |
 
-## Validasi dan pengujian
+Fitur tambahan hanya berpengaruh jika masuk kosakata yang dipelajari. V2 juga memilih bigram melalui tuning. Selisih hasil mencerminkan gabungan perubahan prapemrosesan dan parameter.
 
-| Ukuran | V1 | V2 |
+## Validasi silang pada data latih
+
+| Representasi | F1-macro V1 | F1-macro V2 |
 |---|---:|---:|
-| Alpha terpilih | 1,0 | 0,5 |
+| CountVectorizer awal, 1.000 fitur | 93,35% | 93,96% |
+| TF-IDF, 1.000 fitur | 93,78% | 94,55% |
+| **CountVectorizer setelah tuning** | **93,80%** | **94,69%** |
+
+| Konfigurasi terpilih | V1 | V2 |
+|---|---:|---:|
+| Alpha | 1,0 | 0,1 |
 | Maksimal fitur | 2.000 | 500 |
-| N-gram terpilih | Unigram | Unigram |
-| F1-macro CV dengan parameter V1 | 93,80% | 93,80% |
-| F1-macro CV setelah tuning | 93,80% | 94,26% |
-| Simpangan baku antarfold setelah tuning | 1,93 poin | 1,88 poin |
-| Akurasi uji | 93,37% | 95,18% |
-| Precision macro uji | 93,38% | 95,11% |
-| Recall macro uji | 93,29% | 95,24% |
-| F1-macro uji | 93,33% | 95,16% |
+| Rentang n-gram | Unigram | Unigram dan bigram |
+| Simpangan baku F1 antarfold | 1,93 poin | 1,69 poin |
+
+TF-IDF menjadi pembanding validasi dengan parameter tetap. Selisihnya dengan CountVectorizer hasil tuning pada V2 hanya sekitar 0,14 poin persentase. Kolom `test_score` di masing-masing `cv_results.csv` merujuk pada fold validasi internal.
+
+## Hasil pada 166 ulasan uji
+
+| Metrik | V1 | V2 |
+|---|---:|---:|
+| **F1-macro** | **93,33%** | **95,15%** |
+| Akurasi | 93,37% | 95,18% |
+| Precision macro | 93,38% | 95,25% |
+| Recall macro | 93,29% | 95,07% |
 | Benar / salah | 155 / 11 | 158 / 8 |
 
-Dengan alpha 1 dan 2.000 unigram, perubahan preprocessing saja menghasilkan skor validasi yang praktis sama. Kenaikan terlihat sesudah parameter disesuaikan. TF-IDF unigram 1.000 fitur sebagai pembanding di data latih mencapai 93,78% pada V1 dan 94,40% pada V2. Skor TF-IDF V2 sedikit lebih tinggi daripada Count V2. TF-IDF berada di luar grid Count yang ditetapkan untuk perbandingan utama dan tidak dievaluasi pada data uji.
+F1-macro meningkat 1,81 poin persentase jika dihitung sebelum pembulatan. Kesalahan berkurang 3 dari 11 atau 27,27% secara relatif.
 
-| Aktual | V1 prediksi 0 | V1 prediksi 1 | V2 prediksi 0 | V2 prediksi 1 |
+### Confusion matrix
+
+| Label aktual | V1 prediksi 0 | V1 prediksi 1 | V2 prediksi 0 | V2 prediksi 1 |
 |---|---:|---:|---:|---:|
-| 0 · Negatif/Netral | 84 | 5 | 84 | 5 |
-| 1 · Positif | 6 | 71 | 3 | 74 |
+| 0 · Negatif/Netral | 84 | 5 | 86 | 3 |
+| 1 · Positif | 6 | 71 | 5 | 72 |
 
-Pada V2, precision, recall dan F1 kelas 0 berturut-turut 96,55%, 94,38% dan 95,45%. Untuk kelas 1 nilainya 93,67%, 96,10% dan 94,87%. ID 33, 466 dan 794 membaik. Sebanyak 155 prediksi tetap benar dan delapan tetap salah. Tidak ada prediksi yang berubah dari benar menjadi salah.
+[Grafik V1](output/V1/confusion_matrix.png) · [Grafik V2](output/V2/confusion_matrix.png)
 
-## Tiga contoh dari data uji V2
+### Kinerja per kelas V2
 
-| ID | Kutipan | Aktual → prediksi | Skor positif |
-|---|---|---|---:|
-| 696 | Pngrmn cpt.bahan sesuai harga. | 1 → 1 | 99,87% |
-| 558 | Pengiriman super lama / Bahan lumayan / Harga standar / Trims.. | 0 → 1 | 97,78% |
-| 745 | Jeans nya bagus sii … bawahnya sobek² | 1 → 0 | 0,09% |
+| Kelas | Precision | Recall | F1 | Jumlah |
+|---|---:|---:|---:|---:|
+| Negatif/Netral | 94,51% | 96,63% | 95,56% | 89 |
+| Positif | 96,00% | 93,51% | 94,74% | 77 |
 
-Contoh diambil dari ulasan terpendek untuk TP, FP dan FN. Kontribusi berikut adalah frekuensi fitur dikalikan selisih log probabilitas fitur antarkelas. Nilai positif mendukung kelas 1.
+Dari 166 keputusan berpasangan, 152 benar pada kedua versi, enam membaik, tiga memburuk dan lima tetap salah. Tiga ulasan negatif/netral yang diprediksi positif berpotensi luput dari pemeriksaan. Lima ulasan positif yang diprediksi negatif/netral menambah beban pemeriksaan.
 
-- ID 696. Normalisasi “cpt” menghasilkan “cepat” (+2,56) dan mendukung keputusan positif.
-- ID 558. “super” (+2,99) mengalahkan “lama” (−0,65). Model belum menangkap fungsi kata penguat dalam keluhan ini.
-- ID 745. “sobek” (−1,91) dan beberapa fitur lain mengarah ke kelas 0 meski label asli positif. Teks memuat pujian dan keluhan sehingga label tunggal sulit ditafsirkan. Label sumber dipertahankan.
+## Contoh prediksi dan analisis kesalahan
 
-## Batas kesimpulan
+[Tiga contoh dari data uji V2](output/V2/contoh_prediksi.csv) mencakup satu positif benar, satu positif palsu dan satu negatif palsu. Program memilih ulasan terpendek di setiap kelompok. Gunakan [daftar delapan kesalahan](output/V2/error_analysis.csv) dan [kontribusi fitur](output/V2/kontribusi_fitur.csv) untuk menelusuri keputusan berdasarkan `id_sumber`, yaitu urutan rekaman mulai dari 1 sebelum deduplikasi.
 
-Sepuluh kalimat buatan menggunakan acuan manual. V1 sesuai pada 7 dan V2 pada 10. Contoh tersebut ikut mengilhami aturan, sehingga hasil ini hanya pemeriksaan perilaku. Skor positif belum dikalibrasi. Model dapat salah dengan skor tinggi.
+Tabel berikut memakai **contoh diagnostik tambahan** dari terminal. Angka menunjukkan skor kelas positif.
 
-Data uji yang sama sudah pernah ditinjau sebelum V2 dibuat. Selisih hanya berasal dari tiga keputusan. Hasil ini mendeskripsikan split proyek. Untuk mengukur kemampuan generalisasi, bekukan aturan dan uji pada ulasan baru berlabel yang belum pernah ditinjau. Kamus terbatas, negasi berjarak dan ulasan campuran tetap menjadi tantangan.
+| Ulasan | V1 | V2 | Interpretasi |
+|---|---:|---:|---|
+| Tidak bagus sama sekali | 68,02% | 1,79% | V2 mengubah prediksi menjadi negatif/netral saat pujian didahului negasi. |
+| Bagus sih tapi cepat rusak | 68,23% | <0,01% | V2 mengenali keluhan meskipun ulasan diawali pujian. |
+| Sangat tidak recommended | 73,91% | 21,11% | V2 mengenali negasi pada istilah rekomendasi. |
+
+## Keterbatasan dan reproduksi
+
+V1 sesuai dengan 7 dari 10 acuan manual dan V2 sesuai dengan seluruhnya. Contoh tersebut ikut mengilhami aturan V2 sehingga hasil diagnostik tidak mengukur generalisasi. Skor positif belum dikalibrasi. Negasi berjarak, kosakata di luar kamus dan sentimen campuran masih dapat menimbulkan kesalahan.
+
+Hasil ini berasal dari eksekusi di laptop penulis dengan Python 3.12. Verifikasi kedua versi lulus untuk 166 prediksi, 24 kombinasi per versi, kesamaan fold dan konsistensi diagnostik. Eksekusi sebelumnya di lingkungan lain memilih parameter V2 berbeda meski akurasinya sama. Penyebabnya belum dipastikan. Saat mengulang eksperimen, cocokkan parameter, skor validasi dan matriks kesalahan dengan hasil yang dihasilkan di lingkungan tersebut.
+
+Data uji proyek sudah ditinjau sebelum pengembangan V2. Untuk mengukur kinerja pada ulasan yang benar-benar baru, bekukan aturan dan parameter lalu gunakan kumpulan berlabel lain yang belum pernah diperiksa.
