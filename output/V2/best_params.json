@@ -1,0 +1,8 @@
+{
+  "nb__alpha": 0.1,
+  "vec__max_features": 500,
+  "vec__ngram_range": [
+    1,
+    2
+  ]
+}

@@ -1,0 +1,7 @@
+hasil,id_sumber,ulasan,teks_bersih,asli,prediksi,prob_positif
+TP,696,Pngrmn cpt.bahan sesuai harga.,pngrmn cepat bahan sesuai isyarat_pujian harga,1,1,0.9998331611698719
+FP,558,"Pengiriman super lama
+Bahan lumayan
+Harga standar
+Trims..",kirim super lama bahan lumayan harga standar trims,0,1,0.9820193649168341
+FN,543,Warnanya manis bet sukak ah tapi nyampe nya lama banget kalian jangan lupa beli di sini ya 🥰,warna manis bet sukak ah tapi nyampe kontras_nyampe nya lama banget kalian jangan lupa beli sini,1,0,0.0483165876304238

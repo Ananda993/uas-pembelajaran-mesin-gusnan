@@ -1,0 +1,21 @@
+id_sumber,ulasan,teks_bersih,asli,prediksi,prob_positif,hasil
+73,"Baguss, cuma bahannya tipis dn keset"" gitu
+Lengannya jga trlalu pendek cuma sesiku doang.
+Sesuailah sama hargaa",baguss cuma bahan tipis dn keset gitu lengan trlalu pendek cuma sesi doang sesuai sama hargaa,0,1,0.9483598572113613,FP
+405,Tas ny udah mendarat dngn slmat tp pas d tali nya ky udah lama udah karatan,tas ny darat dngn slmat tapi pas d tali nya ky lama karat,0,1,0.8821033651460087,FP
+33,"Bahan alus, tipis tapi sepertinya enggak nerawang kalo warna gelap. Pengiriman cepet. Recomended lah buat ganti2",bahan alus tipis tapi seperti tidak nerawang kalo warna gelap kirim cepet recomended lah buat ganti,1,0,0.033639089088752516,FN
+794,"Bahan sesuai harga...
+Lumayan buat ganti sehari hari",bahan sesuai harga lumayan buat ganti hari hari,1,0,0.20825532035456873,FN
+558,"Pengiriman super lama
+Bahan lumayan
+Harga standar
+Trims..",kirim super lama bahan lumayan harga standar trims,0,1,0.9496288233361999,FP
+518,"bagus barangnya , kirain yg khaki muda bakal agak terang gitu kaya di foto ternyata pas dateng gelap kek nya salah kirim warna",bagus barang kirain khaki muda bakal agak terang gitu kaya foto nyata pas dateng gelap kek nya salah kirim warna,1,0,0.0001493065902450155,FN
+452,"Kualitas produk bagus sih, tapi saya sedikit kecewa dengan produk ini di gambar terdapat 2 tali tapi aslinya hanya 1 tali saja
+",kualitas produk bagus sih tapi sedikit kecewa produk gambar dapat tali tapi asli tali,0,1,0.877296110479777,FP
+745,"Jeans nya bagus sii, tp di gambar kan bawahnya biasa ko pas dateng bawahnya sobek² begini sii",jeans nya bagus sii tapi gambar kan bawah biasa ko pas dateng bawah sobek begini sii,1,0,0.0019640712071847784,FN
+167,Dari 6 yg di beli 1 kaca nya copot.. varian model nya juga tidak sesuai orderan sebenarnya kecewa walaupun harga murah masa iya jadi rugi karena 1 kacamata TDK bisa d pakai semoga lain kali lebih teliti dalam mengirimkan barang.. mau kasi bintang 2 cuma ga tega..,beli kaca nya copot varian model nya tidak sesuai order benar kecewa walaupun harga murah masa iya jadi rugi kacamata tidak d pakai moga kali lebih teliti kirim barang mau kasi bintang cuma tidak tega,1,0,0.0007435166174520506,FN
+81,"Aneh bajunya bikin emosi ga pas bgt d badan Ngantung plus nyekek bgt d leher klok d pakek ke tarik dari lengannya pas d pakek bajunya,, nyesel bgt :'(",aneh baju bikin emosi tidak pas banget d badan ngantung plus nyekek banget d leher klok d pakek tarik lengan pas d pakek baju nyesel banget,0,1,0.8740822220749882,FP
+466,"Gak nyesel beli di toko ini.
+Tasnya keliatannya kekar, gak asal - asalan lah
+Dan pastinya lucuuuuuuuu banget warna dan modelnya.",tidak nyesel beli toko tas liat kekar tidak asal asal lah pasti lucu banget warna model,1,0,0.4081551205018888,FN

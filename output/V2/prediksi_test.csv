@@ -1,0 +1,216 @@
+id_sumber,ulasan,teks_bersih,asli,prediksi,prob_positif,hasil
+154,"Bahannya panas, terus nerawang, bukan katun kaya yg sebelumnya aku pesan.. sedikit kecewa ihh",bahan panas isyarat_keluhan terus nerawang bukan katun kaya belum aku pesan sedikit kecewa isyarat_keluhan ihh,0,0,3.4269834637979163e-06,TN
+171,"Pengiriman&pengemasan lumayan cepet, harga murceeee bgt tp keliatan kek mahal, model nya bagusss, thank u",kirim emas lumayan cepat harga murce banget tapi liat kontras_liat kek mahal model nya bagus isyarat_pujian thank u,1,1,0.9999916359038458,TP
+623,"Aku kecewa, gmbar tdk sesuai aslix bahnx jelek bngat, udah gtu pengiriman lama bngat, mudah2an cs aku suka si..",aku kecewa isyarat_keluhan gmbar neg_sesuai isyarat_keluhan aslix bahnx jelek isyarat_keluhan bngat gtu kirim lama bngat mudah an cs aku suka isyarat_pujian si,0,0,5.54988627354111e-08,TN
+307,Saya pesan bnyk jam dikirim malah sedikit. Kurang 4 jam penjual gak tanggung jawab padahal barang jualan,pesan bnyk jam kirim malah sedikit kurang jam jual tidak tanggung jawab padahal barang jual,0,0,7.165076970398762e-12,TN
+74,"Saya sangat kecewa,saya pesan hitam kok abu abu yg sampe ,lain kali teliti dong kak,soalnya itu punya orang bukan punya saya 😡",sangat kecewa isyarat_keluhan pesan hitam kok abu abu sampe kali teliti dong kak soal punya orang bukan punya,0,0,1.2979210915453827e-14,TN
+580,"Harusnya kerudung ini mau dipake buat lebaran,tapi grgr overload jadi baru keterima skrg. Ah kecewa sih gajadi dipake pas lebaran",harus kerudung mau dipake buat lebaran tapi grgr kontras_grgr overload jadi baru terima skrg ah kecewa isyarat_keluhan sih gajadi dipake pas isyarat_pujian lebaran,0,0,1.4063690160728552e-05,TN
+699,"Bahannya lembut pol melebihi ekspektasi
+Warnanya juga cantik banget sesuai gambar
+Suka banget sama modelnya cuman sayang lengannya cuman 40cm jadi perlu pake manset dalemnya, coba dong dibuat versi lengen panjangnya :(",bahan lembut isyarat_pujian pol lebih ekspektasi warna cantik isyarat_pujian banget sesuai isyarat_pujian gambar suka isyarat_pujian banget sama model cuman sayang lengan cuman cm jadi perlu pake manset dalem coba dong buat versi lengen panjang,1,1,0.9999999012138736,TP
+430,"Asli sih ini cantik bangt tasnya, suka sekali mau nambah lagi bingung yang mana",asli sih cantik isyarat_pujian bangt tas suka isyarat_pujian sekali mau nambah bingung mana,1,1,0.998314596054069,TP
+73,"Baguss, cuma bahannya tipis dn keset"" gitu
+Lengannya jga trlalu pendek cuma sesiku doang.
+Sesuailah sama hargaa",baguss cuma bahan tipis dn keset gitu lengan trlalu pendek cuma sesi doang sesuai isyarat_pujian sama hargaa,0,1,0.6823441322970027,FP
+696,Pngrmn cpt.bahan sesuai harga.,pngrmn cepat bahan sesuai isyarat_pujian harga,1,1,0.9998331611698719,TP
+781,bagus sesuai harga. terimakasih,bagus isyarat_pujian sesuai isyarat_pujian harga terimakasih,1,1,0.9999967895186281,TP
+527,Pengemasan super lama bgt . Mana warna aquamarine yg harusnya agak muda jdinya malah ABU SMA (ntah warna dr tokonya emg gini/salah kirim gatau),emas super lama banget mana warna aquamarine harus agak muda jdinya malah abu sma ntah warna toko emg gin salah isyarat_keluhan kirim gatau,0,0,2.1734283863922644e-15,TN
+218,"Agak kecewa saya order di toko ini udah barang yg dikirim banyak yg salah warna, ada 4an barang nggk dikirim juga diminta pengembalian dana responn lamaa agak sulittt. Mana barang udah dijual disuruh kirim ke seler lagi. Di mintai dana lagi ditolahh haduh kecewa bangetttt",agak kecewa isyarat_keluhan order toko barang kirim banyak salah isyarat_keluhan warna an barang nggk kirim minta kembali dana responn lamaa agak sulit mana barang jual suruh kirim seler minta dana ditolahh haduh kecewa isyarat_keluhan banget,0,0,4.8993876041431846e-24,TN
+322,"tempat setingnya masa diksh yg putus , entah apa",tempat ting masa diksh putus entah apa,0,0,0.0352688784355443,TN
+143,"Bahan nya adem banget,lembut gak nyangka bakal sebagus ini warna nya juga gak norak😭❤️‍🔥",bahan nya adem banget lembut isyarat_pujian tidak nyangka bakal bagus isyarat_pujian warna nya tidak norak,1,1,0.9999998577195116,TP
+405,Tas ny udah mendarat dngn slmat tp pas d tali nya ky udah lama udah karatan,tas ny darat dngn slmat tapi pas isyarat_pujian kontras_pas d tali nya ky lama karat,0,1,0.9714418838599863,FP
+282,"Kecewa bgt sm seller nya g amanah, pesanan sy g dikirim semua, kurang 2 pesanan g dikirim, sy anjurkan klo beli disini saat pengemasannya dibuka sambil video ya",kecewa isyarat_keluhan banget sama seller nya tidak amanah pesan sy tidak kirim semua kurang pesan tidak kirim sy anjur klo beli sini emas buka video,0,0,7.317714409499327e-12,TN
+33,"Bahan alus, tipis tapi sepertinya enggak nerawang kalo warna gelap. Pengiriman cepet. Recomended lah buat ganti2",bahan alus tipis tapi seperti kontras_seperti tidak nerawang kalo warna gelap kirim cepat rekomendasi isyarat_pujian lah buat ganti,1,1,0.9994062044982702,TP
+347,"penjual ga teliti, Barang ga dikirim, pengajuan dana dipersulit, dana hangus gitu aja",jual tidak teliti barang tidak kirim aju dana sulit dana hangus gitu aja,0,0,8.779178653337009e-07,TN
+133,"Bahannya adem , kain jatuh gtu . Ga panas dan ga bikin gerah , sayangnya agak pendek di aku pas2an di bawah pinggang dikit , tapi sukaaa bngt",bahan adem kain jatuh gtu neg_panas isyarat_pujian tidak bikin gerah isyarat_keluhan sayang agak pendek aku pas isyarat_pujian an bawah pinggang dikit tapi suka isyarat_pujian kontras_suka banget,1,1,0.9999685026524296,TP
+688,"Barang bagus pengiriman cepatt makasiihh ,,,",barang bagus isyarat_pujian kirim cepatt makasiihh,1,1,0.9999796063886863,TP
+85,Pesen 2 cuma dikirim 1 :(,sen cuma kirim,0,0,0.2882563791331012,TN
+830,kualitas produk sangat baik. produk original. harga produk sangat baik.,kualitas produk sangat baik isyarat_pujian produk original harga produk sangat baik isyarat_pujian,1,1,0.9999999999999716,TP
+602,Pengiriman agak terlambat.,kirim agak lambat,0,0,0.19576221175736752,TN
+520,"Worth it parah sih, harga murah tapi gak murahan gais🥺🥰",layak isyarat_pujian it parah isyarat_keluhan sih harga murah tapi tidak kontras_tidak murah gais,1,1,0.9999248782895465,TP
+687,"Kualitas prduk sangat baik,kecepatan pengriman sangat baik,semoga memebrikan terbaik, makasih kakak",kualitas prduk sangat baik isyarat_pujian cepat rim sangat baik isyarat_pujian moga memebrikan baik isyarat_pujian makasih kakak,1,1,0.9999999999998579,TP
+679,"Bahan nya adem dan super lembut banget, ini mah bagus baget.
+Bahan nya adem dan super lembut banget, ini mah bagus baget.
+Bahan nya adem dan super lembut banget, ini mah bagus baget.
+Bahan nya adem dan super lembut banget, ini mah bagus baget.",bahan nya adem super lembut isyarat_pujian banget mah bagus isyarat_pujian baget bahan nya adem super lembut isyarat_pujian banget mah bagus isyarat_pujian baget bahan nya adem super lembut isyarat_pujian banget mah bagus isyarat_pujian baget bahan nya adem super lembut isyarat_pujian banget mah bagus isyarat_pujian baget,1,1,1.0,TP
+386,kecewa kecewaaaaaa,kecewa isyarat_keluhan kecewa isyarat_keluhan,0,0,2.3613818638312387e-06,TN
+185,Penantian yang panjang ya agak lama pengirimannya. Packingnya kebuka gak tau kenapa udah kek gitu tapi untung gda barang yang ilang. ,nanti panjang agak lama kirim packingnya buka tidak tau kek gitu tapi untung kontras_untung gda barang ilang,0,0,1.5643374539754228e-06,TN
+762,"saya sering beli dtoko ini karena produknya bagus harganya murah juga terjangkau,pokoknya ga nyesel beli dsini,recomended bgt",sering beli dtoko produk bagus isyarat_pujian harga murah jangkau pokok neg_sesal isyarat_pujian beli dsini rekomendasi isyarat_pujian banget,1,1,1.0,TP
+25,Sumpaahhh baju 30rb sekeren iniiii gak ngerti lgi bener2 diluar ekspektasii😍😍bahannya tu bukan bahan abal2 gtuu adem gak kasar worth it lah pokoknyaa. Pasti koleksi warna lainnya nii thx ka❤️❤️,sumpaah baju rb keren isyarat_pujian tidak ngerti lgi bener luar ekspektasii bahan tu bukan bahan abal gtuu adem neg_kasar isyarat_pujian layak isyarat_pujian it lah pokoknyaa koleksi warna lain nii thx ka,1,1,0.9999999946488884,TP
+543,Warnanya manis bet sukak ah tapi nyampe nya lama banget kalian jangan lupa beli di sini ya 🥰,warna manis bet sukak ah tapi nyampe kontras_nyampe nya lama banget kalian jangan lupa beli sini,1,0,0.0483165876304238,FN
+530,"Warna dusty pinknya agak beda dari foto, kayak lebih gelap gitu but it's okey👌",warna dusty pinknya agak beda foto kayak lebih gelap gitu but it s okey,0,0,0.00025252040575547,TN
+821,"Bahan bagus, suka banget. Enak dipakai, cocok dipakai untuk jalan²",bahan bagus isyarat_pujian suka isyarat_pujian banget enak pakai cocok isyarat_pujian pakai jalan,1,1,0.9999999329182807,TP
+666,yg dipesan pinggang karet yg dikirim lain pelayanan buruk 👎lain kali kalau mau kirim pesanan liat dulu apa yg dipesan jgn asal kirim aja  kalau mmg tdk ada yg di pesan konfirmasi biar konsumen tdk kecewa.,pes pinggang karet kirim layan buruk isyarat_keluhan kali kalau mau kirim pesan liat dulu apa pes jgn asal kirim aja kalau mmg tidak pesan konfirmasi biar konsumen neg_kecewa isyarat_pujian,0,0,4.2286361530433815e-10,TN
+757,"Harga murah barang sesuai dengan harga, ada yg bagian lepas jahitannya
+Maaf foto TDK sesuai dngan barang",harga murah barang sesuai isyarat_pujian harga bagi lepas jahit maaf foto neg_sesuai isyarat_keluhan dngan barang,0,0,0.002865172315303561,TN
+494,"emang paling the best kalo masalah per tasan mah
+the best juga pengirimannya cuma seharu udh smpe....
+makasssiihhhhhh",emang paling the best kalo masalah per tas mah the best kirim cuma haru smpe makasiih,1,1,0.9999999999986073,TP
+794,"Bahan sesuai harga...
+Lumayan buat ganti sehari hari",bahan sesuai isyarat_pujian harga lumayan buat ganti hari hari,1,1,0.918264830936528,TP
+324,Pesan 2 hanya di krim 1 pdhal udah bayar.kcewa,pesan krim pdhal bayar kcewa,0,0,0.19226818224191708,TN
+691,"Barang nya ok banget,, bagus sesuai harga,,respon nya cepat pengiriman nya juga cepat,, semoga dipakai ny awet .. Terimakasih seller",barang nya banget bagus isyarat_pujian sesuai isyarat_pujian harga respon nya cepat kirim nya cepat moga pakai ny awet isyarat_pujian terimakasih seller,1,1,0.9999999990279775,TP
+481,"Real pict next order lagi, pengiriman cepet sekali cuma sehari,tapi lama di pengemasan karna lagi banjir orderan 😁🤩🤩🤩🤩🤩🤩🤩🤩🤩🤩🤩🤩🤩🤩🤩🤩🤩🤩🤩🤩🤩🤩🤩🤩🤩🤩🤩🤩🤩🤩🤩🤩🤩🤩🤩🤩🤩🤩🤩🤩🤩🤩🤩🤩🤩🤩🤩🤩🤩🤩❤️❤️❤️❤️❤️❤️❤️❤️❤️❤️❤️❤️❤️❤️❤️❤️❤️❤️❤️❤️❤️❤️❤️❤️❤️❤️❤️❤️❤️❤️❤️❤️❤️❤️❤️❤️❤️",real pict next order kirim cepat sekali cuma hari tapi lama kontras_lama emas karna banjir order,1,1,0.9999980631247921,TP
+536,Jugjat susah di akalin cara pakai nyaaa karna bnr2 jauh beda nyaaa sedihhh lebih d perhatikan lagi ya untuk ukuran nya,jugjat susah akalin cara pakai nya karna bnr jauh beda nya sedih lebih d perhati ukur nya,0,0,3.822075761264756e-07,TN
+56,"Kainnya sangat tipis dan kemejanya kekecilan, pengirimannya lama banget. Nyesel bnget udh pesan",kain sangat tipis kemeja kecil kirim lama banget sesal isyarat_keluhan bnget pesan,0,0,0.007420890953952737,TN
+22,"Uda nyampe lama si baru saya kasih penilaian.. kemeja harga segitu harusnya di murahin dikit si soalnya bahannya tipis, panas, dan menerawang karna warna putih.. tapi yasudahlah musti di dobel pake manset biar gk nerawang bgt..",uda nyampe lama si baru kasih nilai kemeja harga segitu harus murahin dikit si soal bahan tipis panas isyarat_keluhan terawang karna warna putih tapi yasudahlah kontras_yasudahlah musti dobel pake manset biar tidak nerawang banget,0,0,3.179043035350109e-07,TN
+769,Baguuusss makasiihh yaa ... Packing aman rapi...❤️❤️😍😍😍😍,bagus isyarat_pujian makasiihh yaa packing aman rapi isyarat_pujian,1,1,0.9997517172115674,TP
+578,"Beli warna hijau pupus, charcoal, silver, tan sma smoke grey. Lumayan kecewa karena warna gak sesuai sma yg di gambar dan pengiriman lumayan lama",beli warna hijau pupus charcoal silver tan sma smoke grey lumayan kecewa isyarat_keluhan warna neg_sesuai isyarat_keluhan sma gambar kirim lumayan lama,0,0,5.596405098151702e-14,TN
+230,Barang cacat yang dikirim,barang cacat isyarat_keluhan kirim,0,0,5.2011593650522905e-05,TN
+321,jelek bangettttt!!!padahal di gambar mh baguss,jelek isyarat_keluhan banget padahal gambar mh baguss,0,0,0.0014897038778698545,TN
+163,"Gak meragukan sih, rekomend bgttt. Th u sellerrrr🥰🥰🥰🥰😘😘😘😘",tidak ragu sih rekomend banget th u seller,1,1,0.98321843836104,TP
+378,"Jam nya kurang , terus rusak rusak yg dikirim :)",jam nya kurang terus rusak isyarat_keluhan rusak isyarat_keluhan kirim,0,0,2.1129527362588182e-16,TN
+144,gila whorit bgt sumpah. bahannya itu adem. Next bakal order disini,gila whorit banget sumpah bahan adem next bakal order sini,1,1,0.9999996071263756,TP
+505,"Barang lama sampai dan perlakuan penjual yg tidak sangat lama bls.dan saya tidak mendapatkan gantungan tas dibagian depan.saat saya menchat pemilik dia selalu mencuekin saya,chat susah di bls.mohon ya kepada penujual agar punya rasa baik kepada pembeli.",barang lama laku jual tidak sangat lama bls tidak dapat gantung tas bagi depan menchat milik selalu mencuekin chat susah bls mohon penujual punya rasa baik isyarat_pujian beli,0,0,0.00047433413897272355,TN
+231,"Untung beli 2, yang 1 cacat mental",untung beli cacat isyarat_keluhan mental,0,0,0.0012493946360309124,TN
+558,"Pengiriman super lama
+Bahan lumayan
+Harga standar
+Trims..",kirim super lama bahan lumayan harga standar trims,0,1,0.9820193649168341,FP
+66,warna nya jreng banget kirain sof atau ga jreng ..jdi ngeri mau make nya ga cocok di badan sama bingung pake celana wrna apa.. ga enk wrnanya mending ambil wrna lain deh klo mau beli jng ccho klo model nya mendingan la,warna nya jreng banget kirain sof tidak jreng jdi ngeri mau make nya neg_cocok isyarat_keluhan badan sama bingung pake celana wrna apa tidak enk wrnanya mending ambil wrna deh klo mau beli jng ccho klo model nya mending la,0,0,8.255597578363051e-08,TN
+408,Cantiiiiik bnget.. gak sempat ftoin keburu di ambil pelanggan,cantik isyarat_pujian bnget tidak sempat ftoin keburu ambil langgan,1,1,0.9994523136806994,TP
+105,Ketiga kalinya beli disini cuttingnya emang cocok bangett bikin keliatan kurus weyy cuma kok skrg harganya naik sih😍🥺,tiga kali beli sini cuttingnya emang cocok isyarat_pujian bangett bikin liat kurus weyy cuma kok skrg harga naik sih,1,1,0.9973677766772595,TP
+323,Kecewa,kecewa isyarat_keluhan,0,0,0.010118958396747611,TN
+512,KECEWA SIH PESENNYA beda malah dikirim sama tapi gapapalah dengan harga segitu:),kecewa isyarat_keluhan sih sen beda malah kirim sama tapi gapapalah kontras_gapapalah harga segitu,0,0,3.3116230889862045e-05,TN
+203,"Real pict,,,cumannn pengiriman agak lama sihhhhh huhuuuu",real pict cuman kirim agak lama sih huhu,0,0,0.3213696578565169,TN
+710,"Bagus banget kacamata nya, kuat juga kokoh harga terjangkau",bagus isyarat_pujian banget kacamata nya kuat kokoh harga jangkau,1,1,0.9998138515812688,TP
+767,"Benar-benar real pick, Bagus bangett,, ini sudah yg ke 3 kali memesan, terimakasihh yaa,, semoga pelanggan aku suka😊",benar benar real pick bagus isyarat_pujian bangett kali mes terimakasihh yaa moga langgan aku suka isyarat_pujian,1,1,0.9999994527922459,TP
+299,"Bagus, tapi strapnya kok beda ya warna item sama merah. Model jamnya juga beda, padahal belinya barengan dan diwaktu yg sama",bagus isyarat_pujian tapi strapnya kontras_strapnya kok beda warna item sama merah model jam beda padahal beli bareng waktu sama,0,0,3.870135205615492e-06,TN
+76,"Yang dikirim cuma baju aja, jilbabnya TDK ada..padahal pesan jilbabnya juga",kirim cuma baju aja jilbab tidak padahal pesan jilbab,0,0,0.008746468829490373,TN
+181,"Terimakasih.... Paket baru saja datang stelah pengiriman lama tapi untung nya sampe sebelum lebaran.... Over all smua barang baguss... Pengemasan oke...............,.......",terimakasih paket baru datang stelah kirim lama tapi untung kontras_untung nya sampe lebaran over all smua barang baguss emas oke,1,0,0.25928365654437874,FN
+418,Sumpah baru kali ini kecewa sama toko ini baru juga kmrin aku psen ponakan aku jga pgn aku beliin lah ga taunya rantenya full lem mending kalo lemnya putih ini mah kuning 😭😭 aga kecewa sama toko nya padahal udh langganan dan tiap pesan selalu baguss kali ini aja yg bikin kecewa 😭😭,sumpah baru kali kecewa isyarat_keluhan sama toko baru kmrin aku psen ponakan aku pgn aku beliin lah tidak tau rante full lem mending kalo lem putih mah kuning aga kecewa isyarat_keluhan sama toko nya padahal langgan tiap pesan selalu baguss kali aja bikin kecewa isyarat_keluhan,0,0,1.3380234356574194e-11,TN
+336,Tombol.buat ngaturnya lepas gabisa diatur pula ! Kecewa,tombol buat ngaturnya lepas gabisa atur kecewa isyarat_keluhan,0,0,1.037944002680215e-08,TN
+803,"Kualitas produk yang baik, produk original, harga produk baik",kualitas produk baik isyarat_pujian produk original harga produk baik isyarat_pujian,1,1,0.9999999480366326,TP
+340,"Beli kedua X bukan nya tambah bagus malah sengaja di kirim barang rusak, beli 3 cuma 1 yng bener nya, yng satu bekas di ganti batre ada bekas lem korea nya, yng satu lagi abis batre nya. Ngga amanah jadi orang, males beli di sini lagi.",beli dua x bukan nya tambah bagus isyarat_pujian malah sengaja kirim barang rusak isyarat_keluhan beli cuma yng bener nya yng satu bekas ganti batre bekas lem korea nya yng satu abis batre nya tidak amanah jadi orang males beli sini,0,0,4.680411071985134e-11,TN
+574,Jilbabnya lebih gelap dari yang ada di foto jadi beda dengan seragam,jilbab lebih gelap foto jadi beda seragam,0,0,0.0011928235347270666,TN
+169,"Bagussss kacamatanyaa, mewah yaa kayak mahal banget gt , tebel juga dan no kaleng2 laaahh .",bagus isyarat_pujian kacamatanyaa mewah yaa kayak mahal banget gt tebel no kaleng lahh,1,1,0.9999734075383613,TP
+459,"Barang real pict, bagus tidak ada kata rugi beli ditoko ini ",barang real pict bagus isyarat_pujian tidak kata rugi beli toko,1,1,0.9973814662587897,TP
+137,"SUKAAAA BANGETTTTT🥰🥰🥰🥰
+BAHANNYA ADEMMMMNNNN PARAH❤️❤️❤️",suka isyarat_pujian banget bahan ademn parah isyarat_keluhan,1,1,0.9999989544001262,TP
+523,"Gajelas ni penjual udah pengiriman nya lama pas dateng yg bagus cuma warna latte doang warna nya pas tebel, yg lain tipis bgt apa lgi warna nude masa warna nya cream kuning ngejreng bgt kaya nenek"" gua make:))",gajelas ni jual kirim nya lama pas isyarat_pujian dateng bagus isyarat_pujian cuma warna latte doang warna nya pas isyarat_pujian tebel tipis banget apa lgi warna nude masa warna nya cream kuning ngejreng banget kaya nenek gua make,0,0,0.000976600656365884,TN
+435,"Sukaaaaaaaaaaaa
+Sesuka itu sama tasnya. Gak pernah mengecewakan. Uwaaaaahhhhh",suka isyarat_pujian suka isyarat_pujian sama tas tidak pernah kecewa isyarat_keluhan uwah,1,1,0.9999999989104538,TP
+449,Bagussssssssss baaaaannnggggeeeeetttt sssuuuummmpaaahhhh parah bgt bagusnyaa...,bagus isyarat_pujian banget sumpah parah isyarat_keluhan banget bagusnyaa,1,1,0.998510646173345,TP
+207,Sumpah bener bener kecewa bngt baru beli di toko ini pertama kali malah dibikin kecewa tdinya mau pesen lgi buat kita foto 1 kelas tapi baru pesen pertama udah kayak gini...kacanya cuman sebelah doank mana lepas lagi.....ini gmna si niat ga si untuk jualan!!!! Kecewa bngt sumpah 😒😠,sumpah bener bener kecewa isyarat_keluhan banget baru beli toko pertama kali malah bikin kecewa isyarat_keluhan tdinya mau sen lgi buat foto kelas tapi baru kontras_baru sen pertama kayak gin kaca cuman belah doank mana lepas gmna si niat tidak si jual kecewa isyarat_keluhan banget sumpah,0,0,6.0485490176768395e-21,TN
+456,"Semoga tidak ads cacat , kmren pesan pengait sbelah nya hilang sebelah",moga tidak ads cacat isyarat_keluhan kmren pesan kait sbelah nya hilang belah,0,0,0.001314601470695357,TN
+265,Gmna sih jam tngn ini🤔 ga bisa di atur lgi hmmm gmana ya ?? Jdi bingung,gmna sih jam tngn tidak atur lgi hm gmana jdi bingung,0,0,0.0011941017675391615,TN
+320,"Barangnya jelek lecet,gak sesuai SM yg di foto",barang jelek isyarat_keluhan lecet isyarat_keluhan neg_sesuai isyarat_keluhan sama foto,0,0,4.121172323644899e-08,TN
+683,👐👐Allahmdullilah Akhrinya baju Muslim koko sampai juga Di rumah.. Amanah banget sukses kurirnya Sophie ,allahmdullilah akhrinya baju muslim koko rumah amanah banget sukses kurir sophie,1,1,0.7199182673637995,TP
+545,Bagussss dong harga 10 ribuan sebagus itu ganyesel si tp nyesel cuma beli 3. Makasi yaaa,bagus isyarat_pujian dong harga ribu bagus isyarat_pujian ganyesel si tapi sesal isyarat_keluhan kontras_sesal cuma beli makas,1,1,0.9999991420080917,TP
+676,"Kecewa berat, barang bolong bekas rokok.. 
+seller nya gmna ini.. yg beginian jangan d kirim dong jdi merusak citra seller nya kan..",kecewa isyarat_keluhan berat barang bolong isyarat_keluhan bekas rokok seller nya gmna begini jangan d kirim dong jdi rusak isyarat_keluhan citra seller nya kan,0,0,4.515367045414517e-11,TN
+721,"Seneng banget akhirnya sampe dan kualitasnya bagus bangeeeet, adem bahannya. Next time order lagi disini",neng banget akhir sampe kualitas bagus isyarat_pujian banget adem bahan next time order sini,1,1,0.9999999914694513,TP
+444,"Biasanya selalu puas, tp kesini2 makin kecewa 😭 terakhir tasnya bernoda skrg kaya gini 😭 mana ini pesenan customer aku lagi",biasa selalu puas isyarat_pujian tapi kesini kontras_kesini makin kecewa isyarat_keluhan akhir tas noda skrg kaya gin mana sen customer aku,0,0,2.190461556022298e-05,TN
+804,"Mantap sesuai dgn gambar, sukses selalu ",mantap isyarat_pujian sesuai isyarat_pujian gambar sukses selalu,1,1,0.9999995052019289,TP
+187,Kacamatanya baguuuss bgt dgn harga semurah ituu. gg kalah sama kacamata yg mahal. thanks seller dan shoppe..,kacamata baguss banget harga murah ituu gg kalah sama kacamata mahal thanks seller shoppe,1,1,0.999999989898825,TP
+249,"Kecewa sih jam nya banyak yang mati tas juga dikirim yang bolong'' padahal pesanan orang semua udh bela""in Ongkir mahal",kecewa isyarat_keluhan sih jam nya banyak mati tas kirim bolong isyarat_keluhan padahal pesan orang semua bela in ongkir mahal,0,0,2.7382855438526514e-08,TN
+3,Sesuai harga. Agak tipis tapi masih oke kok. Warnanya abu tapi kalo difoto emang kayak biru dikit. Thanks sellerr,sesuai isyarat_pujian harga agak tipis tapi oke kontras_oke kok warna abu tapi kalo kontras_kalo foto emang kayak biru dikit thanks sellerr,0,0,0.0023584956296601838,TN
+426,The bestt emg ga prna kecewa beli di sini♥️♥️♥️♥️♥️♥️♥️♥️♥️♥️♥️♥️♥️♥️♥️🥺♥️🥺🥺🥺🥺🥺🥺🥺🥺🥺♥️♥️♥️♥️♥️♥️♥️♥️♥️♥️♥️♥️♥️♥️♥️♥️♥️♥️🥺🥺🥺🥺🥺🥺🥺🥺🥺🥺🥺🥺🥺🥺😍😍😍😍😍😍😍😍😍😍😍😍😍😍😍😍😍😍😍😍😍😍😍,the bestt emg tidak prna kecewa isyarat_keluhan beli sini,1,1,0.9559281893084278,TP
+158,"i love it so much!!! bahan rayon emng the best sih, gk begitu tipis dan gk tebel juga, adem parah! suka bgt sama semuanya, pasti bakal beli lagi disini. warnanya cute parah, gemoyyyyyy!",i love it so much bahan rayon emng the best sih tidak tipis tidak tebel adem parah isyarat_keluhan suka isyarat_pujian banget sama semua bakal beli sini warna cute parah isyarat_keluhan gemoy,1,1,1.0,TP
+376,"Jam nya, sempat eror",jam nya sempat eror,0,0,0.005800841814709074,TN
+170,"Kaca mata yang dateng bagus banget ..
+Harga segitu kacamata kelihatan mahal ..
+Gak bakal nyesel beli kacamata ini yang ada bakal order lagi ..",kaca mata dateng bagus isyarat_pujian banget harga segitu kacamata lihat mahal tidak bakal sesal isyarat_keluhan beli kacamata bakal order,1,1,0.9999964145750696,TP
+518,"bagus barangnya , kirain yg khaki muda bakal agak terang gitu kaya di foto ternyata pas dateng gelap kek nya salah kirim warna",bagus isyarat_pujian barang kirain khaki muda bakal agak terang gitu kaya foto nyata pas isyarat_pujian dateng gelap kek nya salah isyarat_keluhan kirim warna,1,0,1.8374210912662468e-05,FN
+99,"Baguss bgt asliii, ga usah ragu² buat chekout gyss! 
+maap ga sempet ngefoto kemeja nya soalnya udah keburu dipake sma sppu",baguss banget asli tidak usah ragu buat chekout gyss maap tidak sempet ngefoto kemeja nya soal keburu dipake sma sppu,1,1,0.9903742755713847,TP
+695,"Alhamdulillah trimakasih kak din
+Trimakasih admin admin
+Trimakasih shopeee
+Pokokx barangx mantullllllll 😍😍🤗🤗",alhamdulillah trimakasih kak din trimakasih admin admin trimakasih shope pokokx barangx mantul,1,1,0.9294380068789477,TP
+72,Bajunya ada yang robek fatal bgt sumpah kecewa parah sama toko ini lain kali teliti lagi ya,baju robek isyarat_keluhan fatal banget sumpah kecewa isyarat_keluhan parah isyarat_keluhan sama toko kali teliti,0,0,2.8667580364432746e-05,TN
+546,"Baguslah untuk harga segitu ga berekpetasi tinggi juga padahal, tapi ekang sebagus itu kerudungnya next beli lagi deh",bagus isyarat_pujian harga segitu tidak berekpetasi tinggi padahal tapi ekang kontras_ekang bagus isyarat_pujian kerudung next beli deh,1,1,0.9999987343480166,TP
+370,jelek jam nya gk sesuai expetasi,jelek isyarat_keluhan jam nya neg_sesuai isyarat_keluhan expetasi,0,0,4.411817852853656e-08,TN
+198,"Parah kece beudddd,m. Murmerrr murah tapi gak murahannn kece badai parahhhh parah prahhh",parah isyarat_keluhan kece isyarat_pujian beud m murmer murah tapi tidak kontras_tidak murah kece isyarat_pujian badai parah isyarat_keluhan parah isyarat_keluhan prah,1,1,0.9999999998528324,TP
+180,"Paket sudah sampai
+Selalu langganan disini sudah sejak lama
+Terimakasih seller",paket selalu langgan sini sejak lama terimakasih seller,1,1,0.9973675227146835,TP
+204,Bagus sukakkkkkk pengirimannya cepet cuma Dari pihak ekspedisi nya aja yg lama,bagus isyarat_pujian sukak kirim cepat cuma pihak ekspedisi nya aja lama,1,1,0.9994280722981976,TP
+540,"Bahan lumayan tipis, pengiriman lama bgt mungkin karna 12.12, mkasih.",bahan lumayan tipis kirim lama banget mungkin karna mkasih,0,0,0.0038211346711655965,TN
+8,"puas bangett, awalnya takut jelek soalnya buat foto yearbook ternyata pas dateng bagusss!!",puas isyarat_pujian bangett awal takut jelek isyarat_keluhan soal buat foto yearbook nyata pas isyarat_pujian dateng bagus isyarat_pujian,1,1,0.9930433038858217,TP
+817,"Overall bagus sih ya untuk harga segini. Tapi untuk size yang sama (M) kok bisa beda cutting. Size M warna hijau beda cutting lengan nya dengan size M warna hitam. Yang warna hijau lebar dan pendek, sedangkan warna hitam lebih panjang. Mungkin bisa dipastikan dan dicek lagi pas proses produksinya. ",overall bagus isyarat_pujian sih harga gin tapi size kontras_size sama m kok beda cutting size m warna hijau beda cutting lengan nya size m warna hitam warna hijau lebar pendek warna hitam lebih panjang mungkin pasti cek pas isyarat_pujian proses produksi,0,0,5.605153405194754e-18,TN
+110,Ke 2xnya beli disini emang paling top harga murah tapi ya ga murahan kualitasnya,xnya beli sini emang paling top harga murah tapi tidak kontras_tidak murah kualitas,1,1,0.9999684144118732,TP
+403,Pesen brown...yg dkirim blue...cape dech...klo blue mah...dtoko sebelah geh lbh murce...maap jd kecewa...jd hnya bintang 3,sen brown dkirim blue cape dech klo blue mah dtoko belah geh lbh murce maap jd kecewa isyarat_keluhan jd hnya bintang,0,0,2.9048958708624795e-07,TN
+567,"Ada 2 warna yang salah, pesen nya warna Tan sama Mocca yang di kirim malah abu sama dusty",warna salah isyarat_keluhan sen nya warna tan sama mocca kirim malah abu sama dusty,0,0,8.583604918269301e-10,TN
+202,kacamata nya ngga ada padahal pembayaran full dan bukan harganya tp tanggung jawabnya sebagai pelapak di chat ga d bales!!!!!!!,kacamata nya tidak padahal bayar full bukan harga tapi tanggung kontras_tanggung jawab lapak chat tidak d bales,0,0,1.1997073135091318e-08,TN
+453,Baguss bgt pesen pas lagi sale ga usah ragu buat kalian,baguss banget sen pas isyarat_pujian sale tidak usah ragu buat kalian,1,1,0.9999474708728394,TP
+39,Real picture tp ternyata kekecilan sama aku 😭😭😭 jadi gk bs makai duhh siapa yang mo beliii jual rugi ajalahhh,real picture tapi nyata kontras_nyata kecil sama aku jadi tidak bs maka duhh siapa mo beli jual rugi aja,0,0,0.00028656593417446404,TN
+625,Maaf bintang 3. Respon penjual lambat. Pengiriman jg lambat. Jadinya kecewa.,maaf bintang respon jual lambat kirim lambat jadi kecewa isyarat_keluhan,0,0,2.789549266516864e-05,TN
+529,"Kecewa sih pesen 1 jilbab 1 bandana rajut, tpi yg di kirim hanya jilbab nya saja, kualitas jilbabnya lumayan lah dgn harga segitu👍",kecewa isyarat_keluhan sih sen jilbab bandana rajut tapi kirim kontras_kirim jilbab nya kualitas jilbab lumayan lah harga segitu,0,0,0.00782734951428921,TN
+78,"Respon seller sangat buruk. Dichat baik2, gak ada balasan. Baik2 dichat mau ajukan pembatalan malah ditolak. 3 hari kemudian saat barang baru proses kirim baru ada respon ""sudah dikirim kai"" yaiyalah😴😴. oiya di leher cardingannya cuttingannya aneh banget, mending gausah ada bagian itu.",respon seller sangat buruk isyarat_keluhan dichat baik isyarat_pujian tidak balas baik isyarat_pujian dichat mau aju batal malah tolak hari kemudian barang baru proses kirim baru respon kirim kai yaiyalah oiya leher cardingannya cuttingannya aneh banget mending gausah bagi,0,0,0.0001964748697858916,TN
+720,Beli kedua kali nya karena bahan nya bagus banget dan enak banget d pake Nyaaa,beli dua kali nya bahan nya bagus isyarat_pujian banget enak banget d pake nya,1,1,0.9999991361065278,TP
+599,"Pesen warna putih yang sampe warna abu abu, baru pertama beli aja udah kecewa banget",sen warna putih sampe warna abu abu baru pertama beli aja kecewa isyarat_keluhan banget,0,0,1.555928291231676e-13,TN
+68,Awalnya ragu karna harga yg begitu murah bgt dan liat komentnya positif bgt jadi sukaa and mau beli 2 tpi takut nyesel karna suka bgt harga dan kualitas oke bgt so pertama kali beli langsung 5 dan 5²nya itu smuaa gada yg rusak/bikin kecewa omgtt trims reseller dan kurir amanah bgttt,awal ragu karna harga murah banget liat komentnya positif banget jadi sukaa and mau beli tapi takut kontras_takut sesal isyarat_keluhan karna suka isyarat_pujian banget harga kualitas oke banget so pertama kali beli langsung nya smuaa gada rusak isyarat_keluhan bikin kecewa isyarat_keluhan omgtt trims reseller kurir amanah banget,1,1,0.9997194397202984,TP
+259,Saya sudah kirim vidio nya dan ga dj kembalikan uang saya saran jangan beli di sini selalu kurang dan ga ada tanggung jawab nya,kirim vidio nya tidak dj kembali uang saran jangan beli sini selalu kurang tidak tanggung jawab nya,0,0,3.34954092889821e-08,TN
+452,"Kualitas produk bagus sih, tapi saya sedikit kecewa dengan produk ini di gambar terdapat 2 tali tapi aslinya hanya 1 tali saja
+",kualitas produk bagus isyarat_pujian sih tapi sedikit kontras_sedikit kecewa isyarat_keluhan produk gambar dapat tali tapi asli kontras_asli tali,0,0,0.07925924200553958,TN
+801,Suka banget bahanya bagusssssssssssssssssssssssssssss,suka isyarat_pujian banget bahanya bagus isyarat_pujian,1,1,0.9999994094942901,TP
+673,"Ini gimana? Sudah masalah pengiriman hampir 2 minggu baru sampai, saya pesan M malah dikirim L",gimana masalah kirim hampir minggu baru pesan m malah kirim l,0,0,2.779465712592786e-05,TN
+810,"Dukuh bajunya bagus banget..
+Bahannya jg adem
+Suka bgt
+Makasih buat toko ini
+Pengiriman juga cpt bgt
+Kirai pas gajian eh rupanya lebih cpt dr gajian😁",dukuh baju bagus isyarat_pujian banget bahan adem suka isyarat_pujian banget makasih buat toko kirim cepat banget kirai pas isyarat_pujian gaji eh rupa lebih cepat gaji,1,1,1.0,TP
+387,Pesan 2 semuanya rusak,pesan semua rusak isyarat_keluhan,0,0,2.8685008670111004e-06,TN
+733,"Alhamdulillah paketnya sudah sampai,bahannya tipis sesuai dengan harganya ..",alhamdulillah paket bahan tipis sesuai isyarat_pujian harga,1,1,0.9548115127940046,TP
+728,"Bagus pake banget, sesuai size juga, tokonya amanah, thankyou seller, thankyou kurir",bagus isyarat_pujian pake banget sesuai isyarat_pujian size toko amanah thankyou seller thankyou kurir,1,1,0.997591866421133,TP
+414,kecewa order yg brown dikirim biru,kecewa isyarat_keluhan order brown kirim biru,0,0,0.00015561938255458015,TN
+555,Sumpah ini kecewa bgt udah ada warna yg salah kerudung nya telat pengiriman nya sampe 2 Minggu ini buat lebaran sampe GK jadi buat lebaran,sumpah kecewa isyarat_keluhan banget warna salah isyarat_keluhan kerudung nya telat kirim nya sampe minggu buat lebaran sampe tidak jadi buat lebaran,0,0,3.169639344930395e-09,TN
+349,Kak kenapa jam nya aneh baget jam di hp 05:58 tetapi kalo di jam 12:58 sumpah aneh anti air lagi,kak jam nya aneh baget jam hp tapi kalo kontras_kalo jam sumpah aneh anti air,0,0,0.00014106689336902667,TN
+114,kedua kalinya beli disini... emang ga pernah mengecewakan... thanks seller,dua kali beli sini emang tidak pernah kecewa isyarat_keluhan thanks seller,1,1,0.9999999127077539,TP
+610,Kecewa utk pesenan yg ke2 ini..dari segi warna sudah salah..pesen yg darkblue datang yg snowblack..size jg salah minta size 31 dqtang size 34..tp size 34 nya kecil,kecewa isyarat_keluhan utk sen segi warna salah isyarat_keluhan sen darkblue datang snowblack size salah isyarat_keluhan minta size dqtang size tapi size kontras_size nya kecil,0,0,5.640000681476204e-19,TN
+659,"Maaf sblumnya apakah salah kirim produk kok gini banget padahal mah buat kado pacar katanya realfick,,,!? Sepatu nya gak ada box nya cmn di plastikin trus renyok karena gk ada pengaman nya trus ada yg robek di bagian samping lain kali bicara sesuai pakta ya mbak/pak kalau gini susah customer :(",maaf sblumnya salah isyarat_keluhan kirim produk kok gin banget padahal mah buat kado pacar kata realfick sepatu nya tidak box nya cmn plastikin trus renyok tidak kam nya trus robek isyarat_keluhan bagi samping kali bicara sesuai isyarat_pujian pakta mbak pak kalau gin susah customer,0,0,1.9177537999910146e-09,TN
+786,Recomended bahan lembut dan adem pengiriman juga cepat 😍,rekomendasi isyarat_pujian bahan lembut isyarat_pujian adem kirim cepat,1,1,0.9999999999989342,TP
+651,Kecewa ukuran L tp kaya ukuran M. Kecil bgt. Bahannya tipis dan standar. ,kecewa isyarat_keluhan ukur l tapi kaya kontras_kaya ukur m kecil banget bahan tipis standar,0,0,2.2876259629723823e-05,TN
+745,"Jeans nya bagus sii, tp di gambar kan bawahnya biasa ko pas dateng bawahnya sobek² begini sii",jeans nya bagus isyarat_pujian sii tapi gambar kontras_gambar kan bawah biasa ko pas isyarat_pujian dateng bawah sobek isyarat_keluhan begini sii,1,1,0.7127345574047457,TP
+294,"Kan aku beli 2,tapi pencetan nya yang satu lepas,padahal cuma kesenggol,tapi gpp lah,sesuai sama harganya",kan aku beli tapi pencet kontras_pencet nya satu lepas padahal cuma senggol tapi gpp kontras_gpp lah sesuai isyarat_pujian sama harga,0,0,0.00022548320706881485,TN
+167,Dari 6 yg di beli 1 kaca nya copot.. varian model nya juga tidak sesuai orderan sebenarnya kecewa walaupun harga murah masa iya jadi rugi karena 1 kacamata TDK bisa d pakai semoga lain kali lebih teliti dalam mengirimkan barang.. mau kasi bintang 2 cuma ga tega..,beli kaca nya copot varian model nya neg_sesuai isyarat_keluhan order benar kecewa isyarat_keluhan walaupun harga murah masa iya jadi rugi kacamata tidak d pakai moga kali lebih teliti kirim barang mau kasi bintang cuma tidak tega,1,0,2.2715487123736175e-12,FN
+511,"Tasnya realpict dan kembut banget, sumpah gak mengecewakan lah pokoknya",tas realpict kembut banget sumpah neg_kecewa isyarat_pujian lah pokok,1,1,0.9999929091552613,TP
+572,Pengirimannya lama sih menurut aku sampe aku chat karna gak dikirim2,kirim lama sih aku sampe aku chat karna tidak kirim,0,0,3.8269587409754046e-05,TN
+284,Kualitas peroduk sangat tidak sy sukai  sy beli yang sama tadangya sangat kecewa tapi yang hitam sy pesan warna pink hitam datang ya lg yang pink itu ya copot haduhh,kualitas peroduk sangat tidak sy suka isyarat_pujian sy beli sama tadangya sangat kecewa isyarat_keluhan tapi hitam kontras_hitam sy pesan warna pink hitam datang lg pink copot haduhh,0,0,1.8950045264553428e-12,TN
+222,"Pesen kc mt hitam 1, korset 2, dan 5 kc mt anti radiasi. Kc mt anti radiasinya dikrm cm 1. Kecewa bgt. Komplen jg gk bs krn gk vid unboxing. Chat seller jg ribetin. Klo udh bgini brati ini toko gk amanah. Kapok dh blanja d sini.",sen kc mt hitam korset kc mt anti radiasi kc mt anti radiasi dikrm cm kecewa isyarat_keluhan banget komplen tidak bs tidak vid unboxing chat seller ribetin klo bgini brati toko tidak amanah kapok dh blanja d sini,0,0,2.6841805520141137e-13,TN
+723,"Barang g mengecewakan
+Puas bgt
+Pengiriman juga cpet
+Insyaallah langganan lagi dech
+Maaf g ad ft asli
+Yg asli udah di bawa yg punya 🙏",barang neg_kecewa isyarat_pujian puas isyarat_pujian banget kirim cpet insyaallah langgan dech maaf tidak ad ft asli asli bawa punya,1,1,0.9999996438018494,TP
+400,Bagus banget tas nya....kayak tas mahal...next mau order lagi😁,bagus isyarat_pujian banget tas nya kayak tas mahal next mau order,1,1,0.9999997866156974,TP
+352,Gatau kualitasnya pesen barang 300rb cuma dikirim total 100rb minta pengembalun 200rb ga dikasih hati hati yang mau beli disini ownernya ga amanah dan gamau ngecek stock pada tanggal itu,gatau kualitas sen barang rb cuma kirim total rb minta pengembalun rb tidak kasih hati hati mau beli sini ownernya tidak amanah gamau ngecek stock tanggal,0,0,0.0023382621176826625,TN
+420,Mantappppppppp gak pernah kecewa pokonya rekomendasi pokonya mantulll ,mantap isyarat_pujian tidak pernah kecewa isyarat_keluhan poko rekomendasi isyarat_pujian poko mantul,1,1,0.9999999999999716,TP
+732,"aaa bagus bgt😭 size jg pas di kaki kuuu, ku kira ga bakal sebagus ini, ternyata bagus bgt😭 btw, thankyou kak💕",a bagus isyarat_pujian banget size pas isyarat_pujian kaki ku ku kira tidak bakal bagus isyarat_pujian nyata bagus isyarat_pujian banget btw thankyou kak,1,1,0.9999999998170352,TP
+293,MATI JAM NYA TEMEN AKU MARAH SAMA AKU ANJRITT GR2 JAM DOANG INI GIMANA GA TNGGUNG JAWAB KA BARU BELI TP UDAH MATI YA ALLAH KO GA AMNAAH☹️,mati jam nya temen aku marah sama aku anjritt gr jam doang gimana tidak tnggung jawab ka baru beli tapi mati kontras_mati allah ko tidak amnaah,0,0,2.8237346248330146e-08,TN
+38,bahanya kok tipis banget ya terus agak kaku kayak panas gitu tapi gak tau kalo udah di cuci ntar gimana,bahanya kok tipis banget terus agak kaku kayak panas isyarat_keluhan gitu tapi tidak kontras_tidak tau kalo cuci ntar gimana,0,0,1.145801756477638e-06,TN
+827,Terima kasih barang sudah sampai sesuai ukuran dan seesuai gambar bagus terima kasih ya,terima kasih barang sesuai isyarat_pujian ukur seesuai gambar bagus isyarat_pujian terima kasih,1,1,0.9999999958216819,TP
+534,"Kain Warna milonya berbeda dari warna lainnya
+Ketika disetrika kusut",kain warna milonya beda warna lain setrika kusut,0,0,0.0017511984652548655,TN
+700,bagus banget buseettt😭😭😭❤️❤️🥰🥰😍😍😍😍🤸🤸,bagus isyarat_pujian banget buseet,1,1,0.999840008627723,TP
+668,"Pengiriman nya lama, karena toko nya lama ngasih barang ke kurir nyaa, parahh sih, tp kwalita baju nya ok sih",kirim nya lama toko nya lama ngasih barang kurir nyaa parahh sih tapi kwalita kontras_kwalita baju nya sih,0,0,0.1094522157960351,TN
+706,"pengiriman cepett bgtt, baju nya sesuai ekspetasi ga ngecewain pokonyaa. next pgn order warna lain",kirim cepett bgtt baju nya sesuai isyarat_pujian ekspetasi tidak ngecewain pokonyaa next pgn order warna,1,1,0.9935673056600022,TP
+442,"Pesan model apa..yang datang model apa
+Br mau jd langganan sudah dikecewakan",pesan model apa datang model apa br mau jd langgan kecewa isyarat_keluhan,0,0,6.112266047450618e-06,TN
+81,"Aneh bajunya bikin emosi ga pas bgt d badan Ngantung plus nyekek bgt d leher klok d pakek ke tarik dari lengannya pas d pakek bajunya,, nyesel bgt :'(",aneh baju bikin emosi neg_pas isyarat_keluhan banget d badan ngantung plus nyekek banget d leher klok d pakek tarik lengan pas isyarat_pujian d pakek baju sesal isyarat_keluhan banget,0,0,0.0627847112910032,TN
+476,"baguuusssss.... beneran baguss... tas nya gak tampak murahan ,, beneran gud quality,, buat hang out atau segala acara cucok meonggg... in shaa Allah langganan d sini... best seller dahhhh.... 😍😍😍😍😍😍😍😍😍😍😍😍😍😍😘😘😘😘😘😘😘😘😘😘😘😘😘🤗🤗🤗🤗🤗",bagus isyarat_pujian beneran baguss tas nya tidak tampak murah beneran gud quality buat hang out segala acara cucok meong in shaa allah langgan d sini best seller dah,1,1,0.9999999971193034,TP
+466,"Gak nyesel beli di toko ini.
+Tasnya keliatannya kekar, gak asal - asalan lah
+Dan pastinya lucuuuuuuuu banget warna dan modelnya.",neg_sesal isyarat_pujian beli toko tas liat kekar tidak asal asal lah pasti lucu banget warna model,1,1,0.9999899542358966,TP
+797,"setiap belanja selalu ada saj belanja selalu ada saja barang yg tidak dikirim
+tidak jujur
+Kadangana sempat vidio unboxing karna toko lain jujur semua saya pikir toko ini jujur juga ternyata tidak jujur sama sekali
+selalu ada barang yg kurang dikirimnya
+Buat jera, tidak akn saya order ketoko ini lagi",belanja selalu saj belanja selalu barang tidak kirim tidak jujur kadangana sempat vidio unboxing karna toko jujur semua pikir toko jujur nyata tidak jujur sama sekali selalu barang kurang kirim buat jera tidak akn order toko,0,0,0.006229044553307818,TN
+646,"kepanjangan celananya
+pantatnya sesak 
+aku beli ukuran m
+aku pendek dan gendut ternyata ueueueuue
+sedih banget
+aku harus beli ukuran apa biar ps euueueueue",panjang celana pantat sesak aku beli ukur m aku pendek gendut nyata ueueueuue sedih banget aku beli ukur apa biar ps euueueueue,0,0,2.36655933331625e-06,TN
+416,Pokonya mantul GK kecewa belanja d toko ini,poko mantap isyarat_pujian neg_kecewa isyarat_pujian belanja d toko,1,1,0.9999999776191901,TP
+645,Kecewa celana y kecil buat ukuran BB 52 ga muat,kecewa isyarat_keluhan celana y kecil buat ukur bb tidak muat,0,0,3.2162119869464426e-05,TN
+573,"Lama banget pengirimannya masa sampai seminggu, pengiriman buruk. Kualitas sesuai dengan harga, bahan tipis dan terawang. Ukuran kecil ternyata. Tapi termasuk worth it dengan harga segitu.",lama banget kirim masa minggu kirim buruk isyarat_keluhan kualitas sesuai isyarat_pujian harga bahan tipis terawang ukur kecil nyata tapi masuk kontras_masuk layak isyarat_pujian it harga segitu,0,0,0.0008988031502187891,TN
+28,adem bahannya ga terlalu tipis ga terlalu tebal jugaa,adem bahan tidak terlalu tipis tidak terlalu tebal jugaa,1,1,0.9999994163793386,TP
+593,"Warna nya beda banget sama yang di foto, di foto mah kek coklat gitu, lah yang Dateng ke pink muda gitu, aelah nyesel w salah warna akhirnya sama baju",warna nya beda banget sama foto foto mah kek coklat gitu lah dateng pink muda gitu aelah sesal isyarat_keluhan w salah isyarat_keluhan warna akhir sama baju,0,0,8.646458595744767e-11,TN
+109,bagus banget langganan disini ga bosan bahan adem sejuk dan ga nerawang,bagus isyarat_pujian banget langgan sini tidak bosan bahan adem sejuk tidak nerawang,1,1,0.9999998529992277,TP
+97,"Maaf foto aga melenceng, kemeja nya oke cuma kependekan di lengan, bahan jga oke. Sukaa ama kemeja nya cuma di aku aga kekecilan hehe",maaf foto aga lenceng kemeja nya oke cuma pendek lengan bahan oke sukaa ama kemeja nya cuma aku aga kecil hehe,1,0,0.22472063748831383,FN
+302,Untuk pengaturan jam tangan bunder2nya hilang 😌 ga susuai sama fotonya.. jadi kallo mau atur mitesnya susaah... Tolong diteliti lagii . !!,atur jam tangan bunder nya hilang tidak susuai sama foto jadi kallo mau atur mitesnya susaah teliti lagi,0,0,7.028261333839699e-10,TN

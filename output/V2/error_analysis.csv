@@ -1,0 +1,14 @@
+id_sumber,ulasan,teks_bersih,asli,prediksi,prob_positif,hasil
+73,"Baguss, cuma bahannya tipis dn keset"" gitu
+Lengannya jga trlalu pendek cuma sesiku doang.
+Sesuailah sama hargaa",baguss cuma bahan tipis dn keset gitu lengan trlalu pendek cuma sesi doang sesuai isyarat_pujian sama hargaa,0,1,0.6823441322970027,FP
+405,Tas ny udah mendarat dngn slmat tp pas d tali nya ky udah lama udah karatan,tas ny darat dngn slmat tapi pas isyarat_pujian kontras_pas d tali nya ky lama karat,0,1,0.9714418838599863,FP
+543,Warnanya manis bet sukak ah tapi nyampe nya lama banget kalian jangan lupa beli di sini ya 🥰,warna manis bet sukak ah tapi nyampe kontras_nyampe nya lama banget kalian jangan lupa beli sini,1,0,0.0483165876304238,FN
+558,"Pengiriman super lama
+Bahan lumayan
+Harga standar
+Trims..",kirim super lama bahan lumayan harga standar trims,0,1,0.9820193649168341,FP
+181,"Terimakasih.... Paket baru saja datang stelah pengiriman lama tapi untung nya sampe sebelum lebaran.... Over all smua barang baguss... Pengemasan oke...............,.......",terimakasih paket baru datang stelah kirim lama tapi untung kontras_untung nya sampe lebaran over all smua barang baguss emas oke,1,0,0.25928365654437874,FN
+518,"bagus barangnya , kirain yg khaki muda bakal agak terang gitu kaya di foto ternyata pas dateng gelap kek nya salah kirim warna",bagus isyarat_pujian barang kirain khaki muda bakal agak terang gitu kaya foto nyata pas isyarat_pujian dateng gelap kek nya salah isyarat_keluhan kirim warna,1,0,1.8374210912662468e-05,FN
+167,Dari 6 yg di beli 1 kaca nya copot.. varian model nya juga tidak sesuai orderan sebenarnya kecewa walaupun harga murah masa iya jadi rugi karena 1 kacamata TDK bisa d pakai semoga lain kali lebih teliti dalam mengirimkan barang.. mau kasi bintang 2 cuma ga tega..,beli kaca nya copot varian model nya neg_sesuai isyarat_keluhan order benar kecewa isyarat_keluhan walaupun harga murah masa iya jadi rugi kacamata tidak d pakai moga kali lebih teliti kirim barang mau kasi bintang cuma tidak tega,1,0,2.2715487123736175e-12,FN
+97,"Maaf foto aga melenceng, kemeja nya oke cuma kependekan di lengan, bahan jga oke. Sukaa ama kemeja nya cuma di aku aga kekecilan hehe",maaf foto aga lenceng kemeja nya oke cuma pendek lengan bahan oke sukaa ama kemeja nya cuma aku aga kecil hehe,1,0,0.22472063748831383,FN

@@ -1,0 +1,8 @@
+hasil,id_sumber,ulasan,teks_bersih,asli,prediksi,prob_positif
+TP,696,Pngrmn cpt.bahan sesuai harga.,pngrmn cpt bahan sesuai harga,1,1,0.9713096124139625
+FP,558,"Pengiriman super lama
+Bahan lumayan
+Harga standar
+Trims..",kirim super lama bahan lumayan harga standar trims,0,1,0.9496288233361999
+FN,794,"Bahan sesuai harga...
+Lumayan buat ganti sehari hari",bahan sesuai harga lumayan buat ganti hari hari,1,0,0.20825532035456873
