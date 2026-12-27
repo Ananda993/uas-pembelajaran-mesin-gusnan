@@ -39,10 +39,17 @@ Gunakan Python 3.12 (diuji dengan 3.12.16). Muat hanya model joblib tepercaya. P
 - model/V1.joblib dan model/V2.joblib menyimpan pipeline lengkap. output/perbandingan.csv, pasangan_uji.csv dan diagnostik.csv berisi ringkasan, pasangan keputusan uji serta contoh tambahan.
 - Di output/V1 dan output/V2 tersedia folds.csv, cv_results.csv, best_params.json, model_comparison.csv, evaluation_metrics.json, classification_report.csv, confusion_matrix.png, prediksi_test.csv, contoh_prediksi.csv, error_analysis.csv dan kontribusi_fitur.csv. ID sumber dimulai dari 1 sebelum deduplikasi. Kolom test_score di cv_results.csv adalah skor validasi internal scikit-learn.
 
-## Sumber dan penggunaan AI
+## Sumber dan referensi
 
-[Dataset Kaggle](https://www.kaggle.com/datasets/taqiyyaghazi/indonesian-marketplace-product-reviews) · [Repositori proyek](https://github.com/Ananda993/UAS-Pembelajaran-Mesin) · Laporan UTS dan petunjuk UAS individu Pembelajaran Mesin.
+- [Indonesian Marketplace Product Reviews – Kaggle](https://www.kaggle.com/datasets/taqiyyaghazi/indonesian-marketplace-product-reviews)
+- [Repositori proyek](https://github.com/Ananda993/uas-pembelajaran-mesin-gusnan)
+- Laporan Project UTS Pembelajaran Mesin Tahun 2026.
+- Materi perkuliahan Pembelajaran Mesin.
 
-Claude (Anthropic) membantu penyusunan kode awal. ChatGPT (OpenAI) membantu audit, penyusunan aturan dan kode V2, pembuatan contoh diagnostik, pengujian, perbandingan dan dokumentasi. Kamus V2 disusun manual dengan bantuan AI setelah meninjau contoh kesalahan. Angka dalam dokumen berasal dari eksperimen yang dijalankan pada data proyek.
+## Penggunaan AI
 
-Paket ini mencakup kode dan evaluasi. Untuk pengumpulan, tambahkan PPTX maksimum 5 slide, maksimal 4 poin per slide untuk 5 menit. Siapkan PDF 2–3 halaman isi dengan tautan GitHub, sumber dan penggunaan AI untuk Edlink. Pastikan dosen dapat mengunduh model.
+Selama pengerjaan proyek ini, saya menggunakan Claude (Anthropic) dan ChatGPT (OpenAI) untuk membantu penulisan kode, mencari solusi ketika terjadi error, mengembangkan metode preprocessing, serta menganalisis hasil prediksi model.
+
+Saya menjalankan proses training dan testing secara mandiri di laptop saya. Selain menggunakan pengujian otomatis, saya juga menguji model secara manual dengan memasukkan beberapa ulasan baru, khususnya kalimat yang mengandung negasi dan sentimen campuran.
+
+Dari pengujian tersebut, saya menemukan beberapa kesalahan klasifikasi pada model V1 yang kemudian menjadi dasar pengembangan model V2. Hasil kedua model dibandingkan menggunakan pembagian dataset yang sama agar perubahan performanya dapat dievaluasi secara konsisten.
